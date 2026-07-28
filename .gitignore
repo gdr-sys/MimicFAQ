@@ -1,0 +1,4 @@
+.env
+mimicfaq.db
+__pycache__/
+*.pyc
